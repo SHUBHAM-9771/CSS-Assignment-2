@@ -1,0 +1,187 @@
+body {
+    border: 8px solid greenyellow;
+    background-image: url("https://tse4.mm.bing.net/th?id=OIP.xddyM5Z5llwe5nz0xAnhvAHaD_&pid=Api&P=0&h=180");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+}
+.cart0 {
+    display:flex;
+    justify-content: space-between;
+    margin: 30px 30px;
+}
+
+.t1 {
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+}
+.cart1 {
+    border: 10px solid red;
+    border-radius: 35px;
+    background-color: black;
+    color: white;
+    height: 150px;
+    width: 400px;
+    font-size: xx-large;
+    font-style: italic;
+    font-weight: bold;
+    padding-left: 23px;
+}
+
+.t2{
+    display: flex;
+    justify-content: space-between;
+    font-weight: lighter;
+
+}
+.cart2{
+    border: 10px solid red;
+    border-radius: 35px;
+    background-color: black;
+    color: white;
+    height: 70px;
+    width: 430px;
+    text-align: center;
+    font-size: xx-large;
+    font-style: italic;
+    font-weight: bold;
+    display: flex;
+    align-items: self-end;
+    justify-content: space-between;
+    padding-left: 50px;
+    margin-top: 20px;
+}
+.t3 {
+    display: flex;
+    justify-content: center;
+    padding-top: 18px;
+}
+.cart3 {
+    border: 10px solid red;
+    border-radius: 35px;
+    background-color: black;
+    color: white;
+    height: 150px;
+    width: 400px;
+    text-align: center;
+    font-size: x-large;
+    font-style: italic;
+    font-weight: bold;
+}
+.h1 {
+    display: flex;
+}
+
+.card1 {
+    background-color:  rgb(70, 160, 160);
+    border: 7px solid gray;
+    color: black;
+    height: 400px;
+    width: 450px;
+    border-radius: 50%;
+    margin-top: 200px;
+}
+.p1 {
+    margin-left: 25%;
+    margin-top: 20%;
+    text-decoration: underline;
+    font-style: italic;
+    font-size: x-large;
+    font-weight: bolder;  
+}
+.p2 {
+    text-decoration: underline;
+    font-style: italic;
+    font-size: x-large;
+    font-weight: 500;
+    text-align: center;
+}
+.card2 {
+    border: 10px dashed red;
+    width: 35%;
+}
+.p3 p {
+    text-transform: uppercase;
+    font-size: xx-large;
+}
+.p3 {
+    color: red;
+    font-size: x-large;
+    font-weight: 600;
+    text-align: center;
+}
+.p3 label {
+    font-size: large;
+}
+.menu1 {
+    margin: 40px;
+    display: flex;
+}
+.menu {
+    border: 10px solid red;
+    font-style: italic;
+    background-color: black;
+    color: red;
+    width: 500px;
+    height: 80px;
+    text-transform: uppercase;
+    margin-left: 37%;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+.menu2 {
+    display: flex;
+    margin: 40px;
+    justify-content: space-evenly;
+}
+
+.box1 {
+    border: 5px solid black;
+    background-color: aquamarine;
+    color: blue;
+    border-radius: 30px;
+    width: 350px;
+    font-size: x-large;
+}
+.box1 h1{
+    text-align: center;
+}
+
+li {
+    margin-left: 100px;
+    font-size: large;
+}
+
+.menu3 {
+    display: flex;
+    margin: 40px;
+    justify-content: space-evenly;
+}
+
+.box2 {
+    border: 5px solid black;
+    background-color: aquamarine;
+    color: blue;
+    border-radius: 30px;
+    width: 350px;
+    font-size: x-large;
+}
+.box2 h1{
+    text-align: center;
+}
+
+li {
+    margin-left: 100px;
+    font-size: large;
+}
+
+
+
+
+
